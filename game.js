@@ -706,7 +706,7 @@ function updateTextInfo() {
 		if((counter%50)<30) { 
 			var playBeep; 
 			if(lander.fuel <= 0) {
-				playBeep = infoDisplay.showGameInfo("Out of fuel"); 
+				playBeep = infoDisplay.showGameInfo("AUTO ABORT SEQUENCE INITIATED: NO FUEL LEFT"); 
 			} else {
 				playBeep = infoDisplay.showGameInfo("Low on fuel");
 			} 
