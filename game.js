@@ -529,7 +529,7 @@ function setCrashed() {
 	
 	if(lander.fuel<1) { 
 		setGameOver(); 
-		msg = "OUT OF FUEL<br><br>GAME OVER";
+		msg = "AUTO ABORT SEQUENCE INITIATED<br><br>GAME OVER: FUEL LOST";
 		
 	} else {
 		var rnd  = Math.random();
